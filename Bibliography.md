@@ -1,0 +1,4 @@
+- Munzner, T. (2014). Visualization Analysis and Design. Boca Raton: CRC Press.
+- Oracle. (30 of 09 of 2016). Www.oracle.com. Retrieved from http://www.oracle.com/partners/esa/products/applications/primavera/get-started/index.html
+- Enote. (30 of 09 of 2016). Www.enotes.com. Retrieved from http://www.enotes.com/homework-help/what-advantages-using-line-graph-represent-data-514721
+- Sample source for visualizations. Http://square.github.io/crossfilter/
